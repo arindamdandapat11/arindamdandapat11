@@ -17,15 +17,21 @@
 
 ## 🛠️ Languages and Tools
 
-**Languages:** Python · Java · C · JavaScript · Go · SQL
+**Languages:** TypeScript · Python · Java · C · JavaScript · Go · SQL
 
 **AI/ML:** scikit-learn · Hugging Face
 
-**Development:** React · Spring Boot · Flask · Docker · Linux · Git · GCPsrc="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+**Development:** React · Spring Boot · Flask · Docker · Linux · Git · GCP
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=arindamdandapat11&show_icons=true&locale=en&layout=compact" alt="arindamdandapat11" /></p>
+## 📊 Language Usage
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=arindamdandapat11&show_icons=true&locale=en" alt="arindamdandapat11" /></p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arindamdandapat11&layout=donut&langs_count=10&theme=tokyonight&hide_border=true&custom_title=Total%20Language%20Usage" alt="Total language usage" width="480"/>
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=arindamdandapat11&" alt="arindamdandapat11" /></p>
+## 📈 GitHub Activity
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=arindamdandapat11&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="GitHub stats" height="180"/>
+  <img src="https://streak-stats.demolab.com?user=arindamdandapat11&theme=tokyonight&hide_border=true" alt="GitHub streak" height="180"/>
+</p>
