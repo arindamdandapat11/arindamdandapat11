@@ -28,10 +28,3 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arindamdandapat11&layout=donut&langs_count=10&theme=tokyonight&hide_border=true&custom_title=Total%20Language%20Usage" alt="Total language usage" width="480"/>
 </p>
-
-## 📈 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arindamdandapat11&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="GitHub stats" height="180"/>
-  <img src="https://streak-stats.demolab.com?user=arindamdandapat11&theme=tokyonight&hide_border=true" alt="GitHub streak" height="180"/>
-</p>
