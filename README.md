@@ -1,35 +1,27 @@
 <h1 align="center">Hi 👋, I'm Arindam Dandapat</h1>
-<h3 align="center">A passionate Graphic Designer & a Frontend Developer from India</h3>
+<h3 align="center">M.Tech CS &amp; AI student at BIT Mesra · Full-stack developer · Graphic designer</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=arindamdandapat11&label=Profile%20views&color=0e75b6&style=flat" alt="arindamdandapat11" /> </p>
+- 🎓 Studying **Computer Science & AI** at BIT Mesra
+- 🔭 Recent work: **prompt sensitivity** in language models
+- 💬 Ask me about **machine learning, neural networks from scratch, and design**
+- 📫 Reach me at **arindamdandapat11@gmail.com**
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=arindamdandapat11" alt="arindamdandapat11" /></a> </p>
+## 🚀 Projects
 
-- 🔭 I’m currently working on **#######**
+| Project | What it does | Stack |
+|---|---|---|
+| [Label-Drift](https://github.com/arindamdandapat11/Label-Drift) | Tests whether prompt wording alone changes a model's predicted label | Python, Hugging Face, Flask |
+| Ground Zero | Neural network built from first principles, with a live trainer | JavaScript, React |
+| CO2 Emissions Prediction | Ridge Regression and Random Forest on synthetic vehicle data | Python, scikit-learn |
+| IoT Device Authentication | Blockchain-based authentication framework for IoT devices | Go, Hyperledger Fabric, Docker |
 
-- 🌱 I’m currently learning **##################**
+## 🛠️ Languages and Tools
 
-- 💬 Ask me about **##################**
+**Languages:** Python · Java · C · JavaScript · Go · SQL
 
-- 📫 How to reach me **example@gmail.com**
+**AI/ML:** scikit-learn · Hugging Face
 
-- ⚡ Fun fact **Extrovert:0**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/arindam dandapat" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="arindam dandapat" height="30" width="40" /></a>
-<a href="https://fb.com/jjjjjjjjghfkghfhg" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="jjjjjjjjghfkghfhg" height="30" width="40" /></a>
-<a href="https://instagram.com/jfgcdcdcjvghcfjhgc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="jfgcdcdcjvghcfjhgc" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/uyfvfudtghfcjhgcfjghc" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="uyfvfudtghfcjhgcfjghc" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/iutfdikuyofuikyfguiykrf" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="iutfdikuyofuikyfguiykrf" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/ghfdhkgfiytfytfygf" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="ghfdhkgfiytfytfygf" height="30" width="40" /></a>
-<a href="https://www.hackerearth.com/gdcjkdcjkytgdfytcjghvfcjg" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="gdcjkdcjkytgdfytcjghvfcjg" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/ujhfgvkghfkhfvkvffvytf" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="ujhfgvkghfkhfvkvffvytf" height="30" width="40" /></a>
-<a href="https://discord.gg/#######" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="uftyygdfjykgdfyrtdufyd" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+**Development:** React · Spring Boot · Flask · Docker · Linux · Git · GCPsrc="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=arindamdandapat11&show_icons=true&locale=en&layout=compact" alt="arindamdandapat11" /></p>
 
